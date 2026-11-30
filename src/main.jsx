@@ -435,7 +435,7 @@ function App() {
                 </div>
               </fieldset>
                             <fieldset>
-                <legend>الفضة</legend>
+                              <legend>{t.fieldSilver}</legend>
                 <div className="choice-row">
                   {[
                     ['silver_925', 'فضة 925 استرليني'],
@@ -605,3 +605,11 @@ function App() {
 
 createRoot(document.getElementById('root')).render(<App />);
   const [silver, setSilver] = useState('silver_925');
+    fieldSilver: 'الفضة',
+    silver_925: 'فضة 925 استرليني',
+    silver_gold: 'فضة مطلية بذهب عيار 21',
+    silver_rhodium: 'فضة مطلية روديوم',
+          fieldSilver: 'Silver',
+    silver_925: 'Sterling silver 925',
+    silver_gold: 'Silver plated with 21K gold',
+    silver_rhodium: 'Rhodium-plated silver',
