@@ -52,6 +52,10 @@ const copy = {
     phonePlaceholder: '05xxxxxxxx',
     fieldType: 'نوع القطعة',
     fieldGold: 'لون الذهب',
+        fieldSilver: 'الفضة',
+    silver_925: 'فضة 925 استرليني',
+    silver_gold: 'فضة مطلية بذهب عيار 21',
+    silver_rhodium: 'فضة مطلية روديوم',
     yellow: 'أصفر',
     white: 'أبيض',
     rose: 'وردي',
@@ -116,6 +120,10 @@ const copy = {
     phonePlaceholder: '+966 5xxxxxxxx',
     fieldType: 'Piece type',
     fieldGold: 'Gold color',
+        fieldSilver: 'Silver',
+    silver_925: 'Sterling silver 925',
+    silver_gold: 'Silver plated with 21K gold',
+    silver_rhodium: 'Rhodium-plated silver',
     yellow: 'Yellow',
     white: 'White',
     rose: 'Rose',
@@ -164,6 +172,7 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [piece, setPiece] = useState('ring');
   const [gold, setGold] = useState('yellow');
+    const [silver, setSilver] = useState('silver_925');
   const [karat, setKarat] = useState('21');
   const [budget, setBudget] = useState('budget2');
   const [name, setName] = useState('');
@@ -604,12 +613,4 @@ function App() {
 }
 
 createRoot(document.getElementById('root')).render(<App />);
-  const [silver, setSilver] = useState('silver_925');
-    fieldSilver: 'الفضة',
-    silver_925: 'فضة 925 استرليني',
-    silver_gold: 'فضة مطلية بذهب عيار 21',
-    silver_rhodium: 'فضة مطلية روديوم',
-          fieldSilver: 'Silver',
-    silver_925: 'Sterling silver 925',
-    silver_gold: 'Silver plated with 21K gold',
-    silver_rhodium: 'Rhodium-plated silver',
+  
