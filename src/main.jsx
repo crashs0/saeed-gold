@@ -20,6 +20,7 @@ import './styles.css';
 
 const WHATSAPP_NUMBER = '966560080038';
 const INSTAGRAM_URL = 'https://www.instagram.com/saeed_alshathly';
+const TIKTOK_URL = 'https://www.tiktok.com/@saeed.alshazly';
 const EMAIL_ADDRESS = 'saeedgold@gmail.com';
 
 const copy = {
@@ -576,6 +577,9 @@ function App() {
             <a href="#about">{t.navStory}</a>
             <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
               Instagram <ArrowUpRight size={13} />
+            </a>
+                                   <a href={TIKTOK_URL} target="_blank" rel="noreferrer">
+              TikTok <ArrowUpRight size={13} />
             </a>
           </div>
           <div className="footer-contact">
