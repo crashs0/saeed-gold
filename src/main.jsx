@@ -421,7 +421,6 @@ function App() {
                   {[
                     ['yellow', '#C8A45C'],
                     ['white', '#C9C9C4'],
-                    ['rose', '#C98E82'],
                   ].map(([v, color]) => (
                     <button
                       type="button"
@@ -431,6 +430,25 @@ function App() {
                     >
                       <i style={{ background: color }} />
                       {t[v]}
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+                            <fieldset>
+                <legend>الفضة</legend>
+                <div className="choice-row">
+                  {[
+                    ['silver_925', 'فضة 925 استرليني'],
+                    ['silver_gold', 'فضة مطلية بذهب عيار 21'],
+                    ['silver_rhodium', 'فضة مطلية روديوم'],
+                  ].map(([v, label]) => (
+                    <button
+                      type="button"
+                      key={v}
+                      className={`color-choice ${silver === v ? 'active' : ''}`}
+                      onClick={() => setSilver(v)}
+                    >
+                      {label}
                     </button>
                   ))}
                 </div>
@@ -586,3 +604,4 @@ function App() {
 }
 
 createRoot(document.getElementById('root')).render(<App />);
+  const [silver, setSilver] = useState('silver_925');
