@@ -219,13 +219,18 @@ function App() {
     if (!name.trim() || !phone.trim() || !details.trim())
       return setError(t.required);
     setError('');
+        const metalLabel = metal === 'gold' ? t.metalGold : t.metalSilver;
+    const pieceDetail =
+      metal === 'gold'
+        ? `لون الذهب: ${t[gold]}\nالعيار: ${karat}`
+        : `نوع الفضة: ${t[silver]}`;
     const msg = [
       'طلب تصميم جديد — Saeed Gold',
       `الاسم: ${name}`,
       `الجوال: ${phone}`,
       `نوع القطعة: ${t[piece] || piece}`,
-      `لون الذهب: ${t[gold]}`,
-      `العيار: ${karat}`,
+      `نوع المعدن: ${metalLabel}`,
+      pieceDetail,
       `الميزانية: ${t[budget]}`,
       `التفاصيل: ${details}`,
       image ? `الصورة المرجعية: ${image.name} (يرجى إرفاقها في المحادثة)` : '',
