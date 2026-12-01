@@ -447,7 +447,7 @@ function App() {
               </div>
             </fieldset>
             <div className="form-row">
-              <fieldset>
+              <fieldset>                       
                 <legend>{t.fieldGold}</legend>
                 <div className="choice-row">
                   {[
