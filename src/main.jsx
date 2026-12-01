@@ -446,45 +446,50 @@ function App() {
                 ))}
               </div>
             </fieldset>
-            <div className="form-row">
-              <fieldset>                       
-                <legend>{t.fieldGold}</legend>
-                <div className="choice-row">
-                  {[
-                    ['yellow', '#C8A45C'],
-                    ['white', '#C9C9C4'],
-                  ].map(([v, color]) => (
-                    <button
-                      type="button"
-                      key={v}
-                      className={`color-choice ${gold === v ? 'active' : ''}`}
-                      onClick={() => setGold(v)}
-                    >
-                      <i style={{ background: color }} />
-                      {t[v]}
-                    </button>
-                  ))}
-                </div>
-              </fieldset>
-                            <fieldset>
-                              <legend>{t.fieldSilver}</legend>
-                <div className="choice-row">
-                  {[
-                    ['silver_925', 'فضة 925 استرليني'],
-                    ['silver_gold', 'فضة مطلية بذهب عيار 21'],
-                    ['silver_rhodium', 'فضة مطلية روديوم'],
-                  ].map(([v, label]) => (
-                    <button
-                      type="button"
-                      key={v}
-                      className={`color-choice ${silver === v ? 'active' : ''}`}
-                      onClick={() => setSilver(v)}
-                    >
-                      {label}
-                    </button>
-                  ))}
-                </div>
-              </fieldset>
+                        <div className="form-row">
+              {metal === 'gold' && (
+                <fieldset>
+                  <legend>{t.fieldGold}</legend>
+                  <div className="choice-row">
+                    {[
+                      ['yellow', '#C8A45C'],
+                      ['white', '#C9C9C4'],
+                    ].map(([v, color]) => (
+                      <button
+                        type="button"
+                        key={v}
+                        className={`color-choice ${gold === v ? 'active' : ''}`}
+                        onClick={() => setGold(v)}
+                      >
+                        <i style={{ background: color }} />
+                        {t[v]}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+              )}
+              {metal === 'silver' && (
+                <fieldset>
+                  <legend>{t.fieldSilver}</legend>
+                  <div className="choice-row">
+                    {[
+                      ['silver_925', t.silver_925],
+                      ['silver_gold', t.silver_gold],
+                      ['silver_rhodium', t.silver_rhodium],
+                    ].map(([v, label]) => (
+                      <button
+                        type="button"
+                        key={v}
+                        className={`color-choice ${silver === v ? 'active' : ''}`}
+                        onClick={() => setSilver(v)}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+              )}
+            </div>
               <label>
                 {t.fieldKarat}
                 <select
