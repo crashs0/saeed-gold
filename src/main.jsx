@@ -54,6 +54,9 @@ const copy = {
     fieldType: 'نوع القطعة',
     fieldGold: 'لون الذهب',
         fieldSilver: 'الفضة',
+        fieldMetal: 'نوع المعدن',
+    metalGold: 'ذهب',
+    metalSilver: 'فضة',
     silver_925: 'فضة 925 استرليني',
     silver_gold: 'فضة مطلية بذهب عيار 21',
     silver_rhodium: 'فضة مطلية روديوم',
@@ -122,6 +125,9 @@ const copy = {
     fieldType: 'Piece type',
     fieldGold: 'Gold color',
         fieldSilver: 'Silver',
+        fieldMetal: 'Metal type',
+    metalGold: 'Gold',
+    metalSilver: 'Silver',
     silver_925: 'Sterling silver 925',
     silver_gold: 'Silver plated with 21K gold',
     silver_rhodium: 'Rhodium-plated silver',
@@ -174,6 +180,7 @@ function App() {
   const [piece, setPiece] = useState('ring');
   const [gold, setGold] = useState('yellow');
     const [silver, setSilver] = useState('silver_925');
+    const [metal, setMetal] = useState('gold');
   const [karat, setKarat] = useState('21');
   const [budget, setBudget] = useState('budget2');
   const [name, setName] = useState('');
@@ -424,6 +431,21 @@ function App() {
                 ))}
               </select>
             </label>
+                        <fieldset>
+              <legend>{t.fieldMetal}</legend>
+              <div className="choice-row">
+                {[['gold', t.metalGold], ['silver', t.metalSilver]].map(([v, label]) => (
+                  <button
+                    type="button"
+                    key={v}
+                    className={`color-choice ${metal === v ? 'active' : ''}`}
+                    onClick={() => setMetal(v)}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+            </fieldset>
             <div className="form-row">
               <fieldset>
                 <legend>{t.fieldGold}</legend>
