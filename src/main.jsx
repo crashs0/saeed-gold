@@ -503,7 +503,6 @@ function App() {
                   ))}
                 </select>
               </label>
-            </div>
             <label>
               {t.fieldBudget}
               <select
