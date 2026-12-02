@@ -176,6 +176,7 @@ const categories = [
 
 function App() {
   const [lang, setLang] = useState('ar');
+    const [page, setPage] = useState('home');
   const [menuOpen, setMenuOpen] = useState(false);
   const [piece, setPiece] = useState('ring');
   const [gold, setGold] = useState('yellow');
@@ -244,7 +245,7 @@ function App() {
   };
 
   const navItems = [
-        { label: isAr ? 'معرض الصور' : 'Gallery', href: '#gallery' },
+        { label: isAr ? 'معرض الصور' : 'Gallery', href: '#', onClick: () => setPage('gallery') },
     { label: t.navShop, href: '#custom-request' },
     { label: t.navStory, href: '#about' },
     { label: t.navContact, href: '#contact' },
@@ -258,8 +259,7 @@ function App() {
         </a>
         <nav className="desktop-nav">
           {navItems.map((n) => (
-            <a key={n.href} href={n.href}>
-              {n.label}
+              <a key={n.label} href={n.href} onClick={(e) => { if (n.onClick) { e.preventDefault(); n.onClick(); } }}>              {n.label}
             </a>
           ))}
         </nav>
