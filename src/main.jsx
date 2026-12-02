@@ -294,6 +294,14 @@ function App() {
         )}
       </header>
 
+              {page === 'gallery' ? (
+          <main>
+            <button type="button" className="back-btn" onClick={() => setPage('home')}>
+              {isAr ? 'رجوع للرئيسية' : 'Back to home'}
+            </button>
+            <Gallery isAr={isAr} />
+          </main>
+        ) : (
       <main id="top">
         <section className="hero">
           <div className="hero-copy">
@@ -594,8 +602,8 @@ function App() {
             <ArrowUpLeft size={17} />
           </button>
         </section>
-             <Gallery isAr={isAr} />
       </main>
+              )}
 
       <footer id="contact" className="footer">
         <div className="footer-top">
