@@ -38,7 +38,7 @@ export default function Gallery({ isAr }) {
   const current = active !== null ? photos[active] : null;
 
   return (
-    <section id="gallery" className="gallery-section section-wrap">
+    <section className="gallery-section section-wrap">
       <div className="section-heading">
         <div>
           <span className="eyebrow">{isAr ? 'معرض الصور' : 'GALLERY'}</span>
