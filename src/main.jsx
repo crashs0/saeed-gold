@@ -16,7 +16,7 @@ import {
   Globe as Globe2,
   Mail,
 } from 'lucide-react';
-import './styles.css';
+import './styles.css';import Gallery from './Gallery';
 
 const WHATSAPP_NUMBER = '966560080038';
 const INSTAGRAM_URL = 'https://www.instagram.com/saeed_alshathly';
@@ -244,6 +244,7 @@ function App() {
   };
 
   const navItems = [
+        { label: isAr ? 'معرض الصور' : 'Gallery', href: '#gallery' },
     { label: t.navShop, href: '#custom-request' },
     { label: t.navStory, href: '#about' },
     { label: t.navContact, href: '#contact' },
@@ -593,6 +594,7 @@ function App() {
             <ArrowUpLeft size={17} />
           </button>
         </section>
+             <Gallery isAr={isAr} />
       </main>
 
       <footer id="contact" className="footer">
