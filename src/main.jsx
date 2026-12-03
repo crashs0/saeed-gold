@@ -325,8 +325,14 @@ function App() {
             </div>
           </div>
           <div className="hero-visual">
-            <img src="/hero.jpg" alt="Saeed Gold jewelry" />
-            <div className="image-caption">
+            <button
+              type="button"
+              className="hero-img-btn"
+              onClick={() => setPage('gallery')}
+              aria-label="Gallery"
+            >
+              <img src="/hero.jpg" alt="Saeed Gold jewelry" />
+            </button>            <div className="image-caption">
               <span>SG / 001</span>
               <span>ONE OF A KIND</span>
             </div>
