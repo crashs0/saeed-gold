@@ -986,3 +986,5 @@ body {
 .lightbox figcaption{margin-top:14px;color:#f3f1ea;font-size:16px}
 .lightbox-close{position:fixed;top:18px;right:22px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:30px;line-height:1;cursor:pointer}
 @media(max-width:640px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero-img-btn{border:0;padding:0;margin:0;width:100%;height:100%;background:transparent;cursor:pointer;display:block}
+.hero-img-btn img{width:100%;height:100%;object-fit:cover;display:block}
