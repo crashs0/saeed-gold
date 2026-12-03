@@ -283,8 +283,7 @@ function App() {
         {menuOpen && (
           <div className="mobile-menu">
             {navItems.map((n) => (
-              <a key={n.label} href={n.href} onClick={(e) => { if (n.onClick) { e.preventDefault(); n.onClick(); } else { e.preventDefault(); setPage('home'); setTimeout(() => { document.querySelector(n.href)?.scrollIntoView({ behavior: 'smooth' }); }, 50); } }}>              </a>
-            ))}
+              <a key={n.label} href={n.href} onClick={(e) => { e.preventDefault(); setMenuOpen(false); if (n.onClick) { n.onClick(); } else { setPage('home'); setTimeout(() => { document.querySelector(n.href)?.scrollIntoView({ behavior: 'smooth' }); }, 50); } }}>{n.label}</a>            ))}
             <button onClick={() => setLang(isAr ? 'en' : 'ar')}>
               {isAr ? 'English' : 'العربية'}
             </button>
