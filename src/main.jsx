@@ -21,8 +21,7 @@ import './styles.css';import Gallery from './Gallery';
 const WHATSAPP_NUMBER = '966560080038';
 const INSTAGRAM_URL = 'https://www.instagram.com/saeed_alshathly';
 const TIKTOK_URL = 'https://www.tiktok.com/@saeed.alshazly';
-const EMAIL_ADDRESS = 'saeedgold@gmail.com';
-
+const EMAIL_ADDRESS = 'support@saeedgold.com';
 const copy = {
   ar: {
     navShop: 'التصميم حسب الطلب',
