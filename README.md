@@ -1,32 +1,38 @@
-# React + TypeScript + Vite
+# Saeed Gold
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+المصدر القابل للتعديل لموقع سعيد جولد. المشروع مبني باستخدام React وVite
+وأُعيد تركيب المصدر من آخر حزمة نشر متوفرة.
 
-Currently, two official plugins are available:
+## التشغيل المحلي
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+استخدم Node.js 22 أو أحدث.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```sh
+npm ci
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## البناء والمعاينة
+
+```sh
+npm run build
+npm run preview
+```
+
+للنشر على saeedgold.com، انشر محتويات مجلد `dist/` بعد البناء في جذر
+الموقع. المسارات تفترض أن الاستضافة في جذر النطاق. يتولّد ملف HTML لكل رابط
+في المعرض ولكل لغة، وتوجد خريطة الموقع في ناتج البناء. احتفظ بالمصدر وملف
+`package-lock.json` في GitHub. يتجاهل Git مجلدَي `dist/` و`node_modules/`.
+
+| الملف | الوظيفة |
+| --- | --- |
+| `src/main.jsx` | نقطة تشغيل الموقع وتحديد الصفحة واللغة |
+| `src/Home.jsx` | الصفحة الرئيسية |
+| `src/RequestForm.jsx` | نموذج طلب التصميم عبر واتساب |
+| `src/Gallery.jsx` | المعرض وصفحات القطع ومشغّل الفيديو |
+| `src/galleryData.js` | أسماء القطع وملفات الصور والفيديو |
+| `src/styles.css` | تنسيق الموقع والمعرض |
+| `public/` | الصور والشعار والفيديو |
+| `vite.config.js` | إعدادات البناء وروابط الصفحات |
+
+الفيديو التجريبي لسوار الدرعية موجود في `public/media/diriyah-bracelet.mp4`.
